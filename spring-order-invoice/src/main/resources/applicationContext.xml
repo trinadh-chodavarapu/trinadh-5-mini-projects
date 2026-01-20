@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="
+ http://www.springframework.org/schema/beans
+ https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+ <bean id="order1" class="com.klu.model.Order">
+   <property name="orderId" value="ORD-101"/>
+   <property name="customerName" value="Prakash"/>
+   <property name="discountRate" value="5"/>
+
+   <property name="products">
+     <list>
+       <value>Notebook</value>
+       <value>Pen</value>
+       <value>USB Drive</value>
+     </list>
+   </property>
+
+   <property name="qtys">
+     <list>
+       <value>4</value>
+       <value>10</value>
+       <value>1</value>
+     </list>
+   </property>
+
+   <property name="prices">
+     <list>
+       <value>50</value>
+       <value>10</value>
+       <value>499</value>
+     </list>
+   </property>
+ </bean>
+
+</beans>
